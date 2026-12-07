@@ -32,8 +32,10 @@ python benchmark.py
 ```
 Without a key, the benchmark runs in MOCK mode, which only tests the pipeline and is not a valid result.
 
+
+
 ## Team
-Built for PromptWars x HackDare (GDG on Campus RJIT Gwalior).
+Built for PromptWars x HackDare (GDG on Campus RJIT Gwalior)
 Team: SHIVANSH YADAV
 
 
